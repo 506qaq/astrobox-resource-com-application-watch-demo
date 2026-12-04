@@ -1,15 +1,14 @@
 {
   "item": {
-    "id": "com.application.watch.demo",
+    "id": "com.huifeideyu.islandsurvival",
     "restype": "quick_app",
     "name": "荒岛求生像素版",
-    "description": "独自流落荒岛，四面都是海，喝一口海水却只会更渴。沿着沙滩找椰子，在草地摘浆果，趁天还亮，决定把剩下的体力花在哪里。\n想给晚饭加条鱼？装好鱼竿，在海边或池塘抛竿。手腕一震，就是鱼咬钩了，你只有 1.5 秒收杆。饿得等不及时，生鱼也能填肚子，但会损失生命；要是舍得用木头和石头搭一堆火，就能吃上更顶饿的烤鱼。\n林子里还有会主动追人的野猪。同一批木石，可以做成长矛防身，也可以攒下来盖一间小屋。天色渐暗，背包里只剩最后一颗浆果：现在吃掉，还是留作明早的鱼饵\n售价：2元，目前是1.6元！\n下载后需前往爱发电购买激活码才能游玩。爱发电链接：https://afdian.com/item/d61fbcb0ee5611f1a9c752540025c377”。\nQQ 交流群：1085192058\n抖音：会飞的羽\nB 站：会飞的羽e\n更新计划:增加海上玩法，优化内容，新增工具，丰富生物。\n目前之支持小米10 Pro ，后续会继续增加.....",
+    "description": "《荒岛求生》是一款专为小米手环独立开发的像素生存游戏。在岛上，吃完第一颗椰子，记得把壳留下。它是你的第一只水碗。装备空壳，去林中的池塘舀水，回到火堆旁烧开再喝。如果附近只有海水，也能装一壳带回去蒸馏。\n\n到了水边，还可以把椰子壳换成鱼竿，拿一颗浆果作饵。手腕一震，鱼咬钩了，只有 1.5 秒可以收竿。空手而归，就去沙滩找螃蟹。生吃能应急，却要付出生命值的代价。带回营地烤熟，才是一顿顶饿的晚饭。\n\n天色渐暗，体力只够再跑一趟。进林子砍树，能给木屋凑齐最后几块木头，可野猪也在林子里。你可以先做一支长矛，也可以带着今天的收获回屋休息，把这趟冒险留给明天。\n售价：2元，目前是1.6元！\n下载后需前往爱发电购买激活码才能游玩。\nQQ 交流群：1085192058\n抖音：会飞的羽\nB 站：会飞的羽e\n更多关于游戏内容的图片抖音，b站搜会飞的羽可看\n更新计划:增加海上玩法，优化内容，增加天气系统，新增工具，丰富生物。\n ，适配所有pro版机型/不包含7pro/后续会继续增加.....",
     "preview": [
-      "media/01.png",
-      "media/02.png",
-      "media/03.png",
-      "media/04.png",
-      "media/05.png"
+      "media/download (1).png",
+      "media/download (2).png",
+      "media/download.png",
+      "media/download (3).png"
     ],
     "icon": "media/face10fcdf947b9fa39acf939007ea3b.webp",
     "cover": "media/8196bb24e38962ec2c7e3d38ac92b3af.png",
@@ -29,9 +28,14 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.5.4",
-      "file_name": "downloads/com.application.watch.demo.debug.1.5.4.rpk",
-      "versionCode": 18
+      "version": "1.5.9",
+      "file_name": "downloads/com.huifeideyu.islandsurvival.release.1.5.9.rpk",
+      "versionCode": 23
+    },
+    "xmb9p": {
+      "version": "1.5.9",
+      "file_name": "downloads/com.huifeideyu.islandsurvival.release.1.5.9.rpk",
+      "versionCode": 23
     }
   },
   "ext": {}
